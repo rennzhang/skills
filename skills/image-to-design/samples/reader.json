@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "source_type": "image",
+    "source_ref": "Fictional reading screen for a local rendering test",
+    "analysis_model": "handwritten example"
+  },
+  "subject": {
+    "name": "Field Notes",
+    "category": "Article reader",
+    "summary": "A quiet reading page with a narrow text column and a bookmark action."
+  },
+  "canvas": {
+    "density": "low",
+    "major_regions": ["Book title and controls", "Article heading and paragraphs"]
+  },
+  "visual_theme": {
+    "summary": "A warm paper surface and generous margins frame a single essay. Only the saved state uses green.",
+    "traits": ["Warm off-white canvas", "Dark serif headings", "Thin horizontal rules", "Small sans serif labels"]
+  },
+  "palette": {
+    "philosophy": "Keep the article legible and reserve color for the reading controls.",
+    "colors": [
+      { "hex": "#FAF8F1", "role": "Canvas", "where": "Page background", "confidence": "estimated" },
+      { "hex": "#262C28", "role": "Primary text", "where": "Article body", "confidence": "estimated" },
+      { "hex": "#28674A", "role": "Saved state", "where": "Bookmark icon", "confidence": "estimated" },
+      { "hex": "#DAD7CC", "role": "Divider", "where": "Below toolbar", "confidence": "estimated" }
+    ]
+  },
+  "typography": {
+    "summary": "Serif headings establish the article hierarchy. A compact sans serif face separates controls from prose.",
+    "hierarchy": [
+      { "role": "Title", "family": "serif", "size": "36px estimated", "weight": "600", "line_height": "44px estimated", "confidence": "estimated" },
+      { "role": "Body", "family": "serif", "size": "18px estimated", "weight": "400", "line_height": "30px estimated", "confidence": "estimated" },
+      { "role": "Label", "family": "sans-serif", "size": "14px estimated", "weight": "500", "line_height": "20px estimated", "confidence": "estimated" }
+    ],
+    "principles": ["Give prose room to breathe", "Keep navigation visually secondary"]
+  },
+  "components": [
+    {
+      "name": "Toolbar",
+      "observations": ["A rule separates the toolbar from the article", "The book title is left aligned"],
+      "do": ["Align controls vertically", "Use a single bottom rule"],
+      "dont": ["Add a raised panel", "Repeat the title in a badge"]
+    },
+    {
+      "name": "Article",
+      "observations": ["The title wraps naturally", "Paragraphs share a left edge"],
+      "do": ["Constrain the text width", "Separate paragraphs with space"],
+      "dont": ["Center body copy", "Wrap each paragraph in a card"]
+    },
+    {
+      "name": "Bookmark",
+      "observations": ["The saved icon is filled", "A short label follows the icon"],
+      "do": ["Pair the label with the icon", "Keep both on one line"],
+      "dont": ["Use color alone to indicate state", "Enlarge the action beyond the heading"]
+    }
+  ],
+  "layout": {
+    "grid": "Center a single reading column under a wider toolbar.",
+    "spacing_scale": ["8px estimated", "16px estimated", "32px estimated"],
+    "principles": ["Align paragraph starts", "Keep outer margins equal", "Leave space above the title"],
+    "responsive_unknowns": ["The narrow viewport layout has no reference."]
+  },
+  "depth": {
+    "philosophy": "Use whitespace and a thin rule to separate the toolbar from the page.",
+    "levels": [["Base", "Page", "Flat paper", "estimated"], ["Controls", "Toolbar", "Bottom rule", "estimated"]]
+  },
+  "interaction": {
+    "visible_affordances": ["Back arrow in the toolbar", "Bookmark action next to the title", "Text size control on the right"],
+    "unknowns": ["Keyboard focus treatment", "Menu opening motion"]
+  },
+  "evidence": {
+    "observed": ["Single reading column", "One horizontal rule", "Filled bookmark icon"],
+    "estimated": ["The colors are illustrative", "The type scale is approximate"],
+    "unknown": ["Exact font files and breakpoints"],
+    "privacy_notes": ["All names and details in this example are fictional."]
+  },
+  "prompt_guide": {
+    "quick_colors": ["#FAF8F1", "#262C28", "#28674A"],
+    "example_prompts": ["Build a reading screen with one serif article column on a warm canvas.", "Place a compact bookmark and type control in a restrained toolbar above the article."],
+    "iteration_tips": ["Check long titles over two lines.", "Compare margins on both sides of the article.", "Keep body copy readable at larger type sizes."],
+    "region_review_plan": ["Check toolbar label alignment and icon spacing.", "Compare article width and body line height."]
+  }
+}

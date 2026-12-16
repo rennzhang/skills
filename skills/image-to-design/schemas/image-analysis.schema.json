@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "image-to-design image analysis",
+  "type": "object",
+  "required": [
+    "meta",
+    "subject",
+    "canvas",
+    "visual_theme",
+    "palette",
+    "typography",
+    "components",
+    "layout",
+    "depth",
+    "interaction",
+    "evidence",
+    "prompt_guide"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["source_type", "source_ref", "analysis_model"],
+      "properties": {
+        "source_type": { "const": "image" },
+        "source_ref": { "type": "string" },
+        "analysis_model": { "type": "string" },
+        "created_at": { "type": "string" }
+      }
+    },
+    "subject": {
+      "type": "object",
+      "required": ["name", "category", "summary"],
+      "properties": {
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "summary": { "type": "string" }
+      }
+    },
+    "canvas": { "type": "object" },
+    "visual_theme": { "type": "object" },
+    "palette": { "type": "object" },
+    "typography": { "type": "object" },
+    "components": { "type": "array", "minItems": 3 },
+    "layout": { "type": "object" },
+    "depth": { "type": "object" },
+    "interaction": { "type": "object" },
+    "evidence": { "type": "object" },
+    "prompt_guide": {
+      "type": "object",
+      "properties": {
+        "quick_colors": { "type": "array", "items": { "type": "string" } },
+        "example_prompts": { "type": "array", "items": { "type": "string" } },
+        "region_review_plan": { "type": "array", "items": { "type": "string" } },
+        "iteration_tips": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

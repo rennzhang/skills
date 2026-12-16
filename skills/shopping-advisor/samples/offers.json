@@ -1,0 +1,8 @@
+{
+  "currency": "CNY",
+  "unit": "盒",
+  "offers": [
+    { "name": "单盒", "subtotal": 2200, "shipping": 300, "discount": 300, "quantity": 1 },
+    { "name": "双盒", "subtotal": 4600, "shipping": 0, "discount": 300, "quantity": 2 }
+  ]
+}
