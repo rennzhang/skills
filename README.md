@@ -6,6 +6,12 @@ A collection of custom skills for [Claude Code](https://docs.anthropic.com/en/do
 
 Most skills are written in Chinese. The examples below are in English.
 
+### [work-report](skills/work-report/SKILL.md)
+
+Reconstruct a week, two weeks, or a month of work from messages, tickets, documents, code reviews, and AI conversations. Follow up on open items, reconcile conflicting updates, and count each outcome once. Start with pasted notes. [Local preferences](skills/work-report/references/profile.example.md) are optional.
+
+> Try “Here’s last week’s report and this week’s chat. A ticket was closed on Thursday, but the rollout was reversed on Friday. Draft my update and flag anything you still need to verify.”
+
 ### [distill](skills/distill/SKILL.md)
 
 Turn conversations, articles, or project logs into notes you can trace back to the original passages. Keep earlier reasoning when conclusions change. Use it with a Markdown vault or ask for a draft in chat.
