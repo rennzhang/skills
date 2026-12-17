@@ -204,7 +204,7 @@ function detach(rawArgv, args, body) {
   childArgv.push(`--body=${body}`);
   if (separator) childArgv.push("--", ...rest);
   const runtime = inferRuntimeContext();
-  const childEnv = { ...process.env, NOTIFY_FOREGROUND: "1" };
+  const childEnv = { ...process.env, NOTIFY_FOREGROUND: "1", NODE_USE_ENV_PROXY: process.env.NODE_USE_ENV_PROXY || "1" };
   if (!childEnv.NOTIFY_PROVIDER && runtime.provider) childEnv.NOTIFY_PROVIDER = runtime.provider;
   const child = spawn(process.execPath, [ENTRY_PATH, ...childArgv], {
     detached: true,
