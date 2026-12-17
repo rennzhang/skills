@@ -4,6 +4,12 @@ A collection of custom skills for [Claude Code](https://docs.anthropic.com/en/do
 
 ## Skills
 
+### [model-conductor](skills/model-conductor/SKILL.md)
+
+Decide what to handle yourself, which model to bring in, and how to check the result. Choose a quick pass, a full delivery workflow, or a custom split. Use native delegation in T3 Code or AI Dispatch elsewhere.
+
+> Try “Make sure the CSV export respects the active filters. Who should implement it, and how would someone test it without seeing the code? Just give me the plan.”
+
 ### [ui-craft](skills/ui-craft/SKILL.md)
 
 Refine a working interface when there's no fixed mockup. Trace the main task, give secondary controls a home, and check the result with real content, a narrow window, and a failed action.
