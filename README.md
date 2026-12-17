@@ -84,6 +84,10 @@ Turn rough notes into a guide, handoff, or decision memo. Keep the next action v
 
 Explain a technical concept with an HTML diagram. Walk the reader through one concrete example and keep the vocabulary they’ll need later.
 
+### [notify](skills/notify/SKILL.md)
+
+Send non-blocking, runtime-aware task notifications from coding agents or automation hooks (Telegram, Feishu, Bark, ServerChan) with automatic provider/session attribution, deduplication, and JSONL auditing. Runs directly on Node.js (`.mjs`, zero dependencies).
+
 ### skill-reflection
 
 Metacognitive introspection tool. Examines any skill's execution process from a third-eye perspective to discover cognitive blind spots.
