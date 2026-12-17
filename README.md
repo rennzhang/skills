@@ -4,6 +4,32 @@ A collection of custom skills for [Claude Code](https://docs.anthropic.com/en/do
 
 ## Skills
 
+Most skills are written in Chinese. The examples below are in English.
+
+### [distill](skills/distill/SKILL.md)
+
+Turn conversations, articles, or project logs into notes you can trace back to the original passages. Keep earlier reasoning when conclusions change. Use it with a Markdown vault or ask for a draft in chat.
+
+> Try “The March test succeeded, but we only decided in April. Which notes should change? Show me the evidence before editing.”
+
+### [learn-from](skills/learn-from/SKILL.md)
+
+Compare a specific project, article, or workflow with your current setup. Identify what you already have and what would be worth testing.
+
+> Try “Their rename tool catches conflicts before writing. Compare that with ours and suggest one small experiment. Keep the repo unchanged.”
+
+### [agent-cli-design](skills/agent-cli-design/SKILL.md)
+
+Design or review a command-line interface for agents. Check whether a caller can distinguish an empty result from an error or safely recover after a timeout. Includes a [verification guide](skills/agent-cli-design/references/guide.md).
+
+> Try “Review our bulk import command. If the connection drops, how can an agent tell which rows were saved?”
+
+### [skill-creator](skills/skill-creator/SKILL.md)
+
+Build a skill from a repeated task, refine an existing one, or check whether it delivers the intended result. Test both the requests it should handle and those it should leave alone.
+
+> Try “Turn our meeting notes workflow into a skill. Test it on a transcript where everyone makes suggestions but nobody makes a decision.”
+
 ### [model-conductor](skills/model-conductor/SKILL.md)
 
 Decide what to handle yourself, which model to bring in, and how to check the result. Choose a quick pass, a full delivery workflow, or a custom split. Use native delegation in T3 Code or AI Dispatch elsewhere.
@@ -77,20 +103,16 @@ Export Doubao public share threads (`doubao.com/thread/...`) to Markdown with op
 
 ## Installation
 
-Copy any skill folder into your `~/.claude/skills/` directory:
+From the repository root, choose a skill directory and copy it with its supporting files. Change `distill` to the skill you want. If your agent already has a skill with the same name, especially `skill-creator`, compare the two before installing.
 
 ```bash
-cp -r skills/ui-craft ~/.claude/skills/
-cp -r skills/party-review ~/.claude/skills/
-cp -r skills/image-to-design ~/.claude/skills/
-cp -r skills/shopping-advisor ~/.claude/skills/
-cp -r skills/research-propose ~/.claude/skills/
-cp -r skills/doc-writer ~/.claude/skills/
-cp -r skills/eli5 ~/.claude/skills/
-cp -r skills/doc-reviewer ~/.claude/skills/
-cp -r skills/skill-reflection ~/.claude/skills/
-cp -r skills/team-compete ~/.claude/skills/
-cp -r skills/doubao-exporter ~/.claude/skills/
+skill=distill
+target="$HOME/.claude/skills"
+if [ -e "$target/$skill" ] || [ -L "$target/$skill" ]; then
+  echo "Already exists: $target/$skill"
+else
+  mkdir -p "$target" && cp -R "skills/$skill" "$target/"
+fi
 ```
 
 ## License
