@@ -84,12 +84,6 @@ Turn rough notes into a guide, handoff, or decision memo. Keep the next action v
 
 Explain a technical concept with an HTML diagram. Walk the reader through one concrete example and keep the vocabulary they’ll need later.
 
-### doc-reviewer
-
-Technical document deep review & optimization. Treats review comments as hypotheses to verify against actual code, not commands to blindly follow.
-
-**Core workflow**: Classify suggestions → Verify against code (Grep/Read) → Accept / Partially accept / Reject → Apply minimal fixes
-
 ### skill-reflection
 
 Metacognitive introspection tool. Examines any skill's execution process from a third-eye perspective to discover cognitive blind spots.
