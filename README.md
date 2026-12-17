@@ -60,6 +60,12 @@ Turn a reference screenshot into a design spec, an evidence log, and a prompt fo
 
 > Try “Extract the design language from this screenshot. Mark anything we can’t tell from a still image.”
 
+### [poster](skills/poster/SKILL.md)
+
+Turn notes, data, or a report into a mobile poster. Poster picks a style based on the material, or you can choose one of 14 styles or supply a reference image. Keep the editable HTML and export a full-height PNG locally with Node.js 22+, Playwright, and Chromium.
+
+> Try “Turn this weekly report into a phone-sized poster. Lead with what shipped, keep the open issues visible, and label the units on every chart.”
+
 ### [shopping-advisor](skills/shopping-advisor/SKILL.md)
 
 Compare equivalent products, check what the warranty covers, and separate confirmed discounts from conditional offers. An optional Node.js 18+ script compares order totals and unit prices.
